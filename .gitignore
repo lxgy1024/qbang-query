@@ -1,0 +1,14 @@
+# Android 构建工具（build.ps1 首次运行自动下载）
+android/tools/
+
+# 构建中间产物 / 本地输出
+android/build/
+android/dist/
+android/backup/
+
+# Windows 构建中间产物
+windows/bin/
+windows/obj/
+windows/publish/
+.vs/
+*.user
